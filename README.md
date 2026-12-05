@@ -1,7 +1,7 @@
 # SFML-2.5.1 64-bit Installation Guide
 SFML is a C++ GUI library used to create multimedia quick developed by [the SFML team](https://github.com/SFML). This installation guide is mainly for Visual Studios Code but should also work for other text editors or IDE's. To set this up and begin your project, see the instructions below.
 + ***NOTE:*** The mingw64 version that comes with the installation has SFML imports, use the given mingw64 version instead of your current version for SFML-only projects, otherwise import other libraries are required.
-+ ***SFML-2.5.1 is currently the latest stable release of SFML***
++ ***SFML-2.5.1 is currently no longer the latest release for SFML***
 ## Installation Instructions
 ### Step 1:
 clone this GitHub repo into a folder
